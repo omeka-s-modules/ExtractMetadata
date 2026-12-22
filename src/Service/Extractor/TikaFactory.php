@@ -7,7 +7,7 @@ use Interop\Container\ContainerInterface;
 
 class TikaFactory implements FactoryInterface
 {
-    public function __invoke(ContainerInterface $services, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $services, $requestedName, ?array $options = null)
     {
         $cli = $services->get('Omeka\Cli');
         $config = $services->get('Config');
