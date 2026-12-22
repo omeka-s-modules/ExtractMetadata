@@ -39,7 +39,7 @@ class Exiftool implements ExtractorInterface
         if (false === $commandPath) {
             return false;
         }
-        $command = sprintf('%s -json -groupHeadings %s', $commandPath, $filePath);
+        $command = sprintf('%s -json -groupHeadings %s', $commandPath, escapeshellarg($filePath));
         $metadata = json_decode($this->cli->execute($command), true)[0];
         return $metadata;
     }
