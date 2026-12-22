@@ -92,7 +92,7 @@ class JsonPointer implements MapperInterface
 
                 $valuesToAdd[$resourceType][] = $value;
                 if ($map['replace']) {
-                    $propertiesToClear[$resourceType][$property] = $property;
+                    $propertiesToClear[$resourceType][$property->getId()] = $property;
                 }
             }
         }
