@@ -610,7 +610,7 @@ SQL;
                     $canvas['images'][0]['resource']['height'] = $height;
                 }
                 break;
-            // IIIF Presentation API v3
+                // IIIF Presentation API v3
             case 'iiif_presentation.3.media.canvas':
                 if ($width && $height) {
                     // Content resource must have both width and height.

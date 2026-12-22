@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2024
+# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-25 14:43-0400\n"
+"POT-Creation-Date: 2026-12-22 18:14-0500\n"
 "PO-Revision-Date: 2021-09-20 18:27+0000\n"
-"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2024\n"
+"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025\n"
 "Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -31,7 +31,7 @@ msgstr "Extractors"
 
 #: view/common/extract-metadata-config-form.phtml:5
 msgid "Mappers"
-msgstr ""
+msgstr "Mapadors"
 
 #: view/common/extract-metadata-config-form.phtml:6
 msgid "JSON Pointer crosswalk"
@@ -40,6 +40,8 @@ msgstr "JSON Pointer crosswalk"
 #: view/common/extract-metadata-config-form.phtml:10
 msgid "Select which extractors to enable when extracting metadata from files."
 msgstr ""
+"Seleccioneu quins extractors voleu activar per extreure metadades dels "
+"fitxers."
 
 #: view/common/extract-metadata-config-form.phtml:14
 #: view/common/extract-metadata-config-form.phtml:119
@@ -59,13 +61,19 @@ msgstr "Activat"
 msgid ""
 "Select which mappers to enable when mapping metadata to resource values."
 msgstr ""
+"Seleccioneu quins mapadors voleu activar per mapar les metadades als valors "
+"dels recursos."
 
 #: view/common/extract-metadata-config-form.phtml:47
 msgid "Mapper"
-msgstr ""
+msgstr "Mapador"
 
 #: view/common/extract-metadata-config-form.phtml:53
 msgid "[no mapper]"
+msgstr "[sense mapador]"
+
+#: view/common/extract-metadata-config-form.phtml:101
+msgid "Delete map"
 msgstr ""
 
 #: view/common/extract-metadata-config-form.phtml:108
@@ -75,17 +83,17 @@ msgid ""
 "\"Pointer\" must be formatted using a JSON pointer as defined by the %sIETF "
 "standard%s."
 msgstr ""
-"Definiu la passarel·la de metadades per al mapejador de punters JSON. "
-"Tingueu en compte que el \"Pointer\" s'ha de formatar utilitzant un punter "
-"JSON tal com el defineix a l'%sIETF standard%s."
+"Definiu la passarel·la de metadades per al mapador de punters JSON. Tingueu "
+"en compte que el \"Pointer\" s'ha de formatar utilitzant un punter JSON tal "
+"com el defineix a l'%sIETF standard%s."
 
 #: view/common/extract-metadata-config-form.phtml:111
 msgid "Add map +"
-msgstr ""
+msgstr "Afegeix un mapatge +"
 
 #: view/common/extract-metadata-config-form.phtml:120
 msgid "Pointer"
-msgstr ""
+msgstr "Pointer"
 
 #: view/common/extract-metadata-config-form.phtml:122
 msgid "Replace values"

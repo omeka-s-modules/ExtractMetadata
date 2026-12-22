@@ -1,0 +1,126 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Tomasz Sopylo <tomasz@sopylo.pl>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 18:14-0500\n"
+"PO-Revision-Date: 2021-09-20 18:27+0000\n"
+"Last-Translator: Tomasz Sopylo <tomasz@sopylo.pl>, 2026\n"
+"Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: Module.php:244 Module.php:261 Module.php:286
+msgid "Extract metadata"
+msgstr "Wyodrębnij metadane"
+
+#: view/common/extract-metadata-config-form.phtml:4
+msgid "Extractors"
+msgstr "Ekstraktory"
+
+#: view/common/extract-metadata-config-form.phtml:5
+msgid "Mappers"
+msgstr "Mapy"
+
+#: view/common/extract-metadata-config-form.phtml:6
+msgid "JSON Pointer crosswalk"
+msgstr "Przejrzysty wskaźnik JSON"
+
+#: view/common/extract-metadata-config-form.phtml:10
+msgid "Select which extractors to enable when extracting metadata from files."
+msgstr ""
+"Wybierz, które ekstraktory włączyć podczas wyodrębniania metadanych z "
+"plików."
+
+#: view/common/extract-metadata-config-form.phtml:14
+#: view/common/extract-metadata-config-form.phtml:119
+msgid "Extractor"
+msgstr "Ekstraktor"
+
+#: view/common/extract-metadata-config-form.phtml:15
+msgid "Available"
+msgstr "Dostępny"
+
+#: view/common/extract-metadata-config-form.phtml:16
+#: view/common/extract-metadata-config-form.phtml:48
+msgid "Enabled"
+msgstr "Włączone"
+
+#: view/common/extract-metadata-config-form.phtml:43
+msgid ""
+"Select which mappers to enable when mapping metadata to resource values."
+msgstr ""
+"Wybierz, które mapery mają być włączone podczas mapowania metadanych na "
+"wartości zasobów."
+
+#: view/common/extract-metadata-config-form.phtml:47
+msgid "Mapper"
+msgstr "Mapper"
+
+#: view/common/extract-metadata-config-form.phtml:53
+msgid "[no mapper]"
+msgstr "[brak mapera]"
+
+#: view/common/extract-metadata-config-form.phtml:101
+msgid "Delete map"
+msgstr ""
+
+#: view/common/extract-metadata-config-form.phtml:108
+#, php-format
+msgid ""
+"Define the metadata crosswalk for the JSON Pointer mapper. Note that the "
+"\"Pointer\" must be formatted using a JSON pointer as defined by the %sIETF "
+"standard%s."
+msgstr ""
+"Zdefiniuj mapowanie metadanych dla mappera wskaźników JSON. Zauważ, że "
+"\"Wskaźnik\" musi być sformatowany zgodnie z wskaźnikiem JSON, jak "
+"zdefiniowano w %sstandardzie IETF%s."
+
+#: view/common/extract-metadata-config-form.phtml:111
+msgid "Add map +"
+msgstr "Dodaj mapę +"
+
+#: view/common/extract-metadata-config-form.phtml:120
+msgid "Pointer"
+msgstr "Wskaźnik"
+
+#: view/common/extract-metadata-config-form.phtml:122
+msgid "Replace values"
+msgstr "Zastąp wartości"
+
+#: view/common/extract-metadata-section-media-edit.phtml:7
+#: view/common/extract-metadata-section-media-show.phtml:6
+#, php-format
+msgid "Last extracted %s."
+msgstr "Ostatnio wyodrębnione %s."
+
+#: Module.php:21
+msgid "Refresh metadata"
+msgstr "Odśwież metadane"
+
+#: Module.php:22
+msgid "Refresh and map metadata"
+msgstr "Odśwież i zmapuj metadane"
+
+#: Module.php:23
+msgid "Map metadata"
+msgstr "Metadane mapy"
+
+#: Module.php:24
+msgid "Delete metadata"
+msgstr "Usuń metadane"
+
+#: Module.php:544
+msgid "[No action]"
+msgstr "[Brak akcji]"

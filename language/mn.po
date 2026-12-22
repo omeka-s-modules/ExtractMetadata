@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-25 14:43-0400\n"
+"POT-Creation-Date: 2026-12-22 18:14-0500\n"
 "PO-Revision-Date: 2021-09-20 18:27+0000\n"
 "Last-Translator: Khaidav T. <khaidaw@yahoo.com>, 2023\n"
 "Language-Team: Mongolian (https://app.transifex.com/omeka/teams/14184/mn/)\n"
@@ -66,6 +66,10 @@ msgstr ""
 
 #: view/common/extract-metadata-config-form.phtml:53
 msgid "[no mapper]"
+msgstr ""
+
+#: view/common/extract-metadata-config-form.phtml:101
+msgid "Delete map"
 msgstr ""
 
 #: view/common/extract-metadata-config-form.phtml:108

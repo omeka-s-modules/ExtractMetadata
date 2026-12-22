@@ -1,6 +1,6 @@
 # Extract Metadata
 
-An Omeka S module for that allows site administrators to extract embedded metadata from media files, such as photograph metadata embedded when a digital camera takes a picture. 
+An Omeka S module that allows site administrators to extract embedded metadata from media files, such as photograph metadata embedded when a digital camera takes a picture. 
 
 The module can manually extract embedded metadata found on individual files, and adds batch-editing features. When enabled, it automatically works on newly uploaded files, and can work on bulk imports. The extracted metadata can be copied onto Omeka S item and media properties with mapping configuration.
 

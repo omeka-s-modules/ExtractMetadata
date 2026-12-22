@@ -70,42 +70,42 @@ class ExtractMetadata extends Entity\AbstractEntity
         return $this->id;
     }
 
-    public function setMedia(Entity\Media $media) : void
+    public function setMedia(Entity\Media $media): void
     {
         $this->media = $media;
     }
 
-    public function getMedia() : Entity\Media
+    public function getMedia(): Entity\Media
     {
         return $this->media;
     }
 
-    public function setExtracted(DateTime $extracted) : void
+    public function setExtracted(DateTime $extracted): void
     {
         $this->extracted = $extracted;
     }
 
-    public function getExtracted() : DateTime
+    public function getExtracted(): DateTime
     {
         return $this->extracted;
     }
 
-    public function setExtractor(string $extractor) : void
+    public function setExtractor(string $extractor): void
     {
         $this->extractor = $extractor;
     }
 
-    public function getExtractor() : string
+    public function getExtractor(): string
     {
         return $this->extractor;
     }
 
-    public function setMetadata(array $metadata) : void
+    public function setMetadata(array $metadata): void
     {
         $this->metadata = $metadata;
     }
 
-    public function getMetadata() : array
+    public function getMetadata(): array
     {
         return $this->metadata;
     }

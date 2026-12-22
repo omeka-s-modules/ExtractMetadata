@@ -4,16 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Martin Slavík <martin.d.slavik@gmail.com>, 2022
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-10-25 14:43-0400\n"
+"POT-Creation-Date: 2026-12-22 18:14-0500\n"
 "PO-Revision-Date: 2021-09-20 18:27+0000\n"
-"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2022\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
 "Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -35,7 +35,7 @@ msgstr "Mapovače"
 
 #: view/common/extract-metadata-config-form.phtml:6
 msgid "JSON Pointer crosswalk"
-msgstr ""
+msgstr "Převodní tabulka ukazatelů JSON"
 
 #: view/common/extract-metadata-config-form.phtml:10
 msgid "Select which extractors to enable when extracting metadata from files."
@@ -69,6 +69,10 @@ msgstr "Mapovač"
 msgid "[no mapper]"
 msgstr "[žádný mapovač]"
 
+#: view/common/extract-metadata-config-form.phtml:101
+msgid "Delete map"
+msgstr ""
+
 #: view/common/extract-metadata-config-form.phtml:108
 #, php-format
 msgid ""
@@ -76,6 +80,9 @@ msgid ""
 "\"Pointer\" must be formatted using a JSON pointer as defined by the %sIETF "
 "standard%s."
 msgstr ""
+"Definujte mapování metadat pro mapovač JSON ukazatelů. Upozorňujeme, že "
+"„ukazatel“ musí být naformátován jako JSON ukazatel podle definice %sv IETF "
+"standardu %s."
 
 #: view/common/extract-metadata-config-form.phtml:111
 msgid "Add map +"
